@@ -89,7 +89,7 @@ const BESIDE = [
 /* The pilot (Alec, 3 Dec 2026): limited spots, never a number, no price on the page. Same cards as "On the board". */
 const PILOT = [
   { k: "Limited spots", v: "We are keeping the pilot small, so each practice gets our full attention through setup and the first months." },
-  { k: "Your aging report, pulled for you", v: "Whatever EHR you use, we pull the aging report for you. Your billing specialist starts with the list, and there is no vendor integration to wait for." },
+  { k: "Your aging report, pulled for you", v: "We pull the aging report from the EHR you already use. Your billing specialist starts with the list, and there is no vendor integration to wait for." },
   { k: "Checked through Stedi", v: "Insurer lookups run through Stedi, a healthcare clearinghouse. Syntegrity is a Stedi Platform Partner." },
   { k: "You shape what comes next", v: "We set it up with you on your own reports, and what your billing specialist tells us decides what we build next." },
 ];
