@@ -86,9 +86,9 @@ const BESIDE = [
   { k: "The nearest deadline comes first", v: "Claims are ordered by timely filing deadline, so the ones about to expire are worked first." },
 ];
 
-/* The pilot (Alec, 3 Dec 2026): three spots, no price on the page. Same cards as "On the board". */
+/* The pilot (Alec, 3 Dec 2026): limited spots, never a number, no price on the page. Same cards as "On the board". */
 const PILOT = [
-  { k: "Three spots", v: "We are taking three independent practices, so each one gets our full attention through setup and the first months." },
+  { k: "Limited spots", v: "We are keeping the pilot small, so each practice gets our full attention through setup and the first months." },
   { k: "Your aging report, pulled for you", v: "Whatever EHR you use, we pull the aging report for you. Your billing specialist starts with the list, and there is no vendor integration to wait for." },
   { k: "Checked through Stedi", v: "Insurer lookups run through Stedi, a healthcare clearinghouse. Syntegrity is a Stedi Platform Partner." },
   { k: "You shape what comes next", v: "We set it up with you on your own reports, and what your billing specialist tells us decides what we build next." },
@@ -132,7 +132,7 @@ export default function ClaimStridePage() {
           <div className="v7-claims-band">
             <a href="#pilot" className="v7-claims-link">
               <span>
-                <span className="v7-claims-ask">The pilot is open for three practices.</span>{" "}
+                <span className="v7-claims-ask">The pilot is open, and spots are limited.</span>{" "}
                 <span className="v7-claims-go">See the pilot</span>
               </span>
               <span className="arrow-link-ar" aria-hidden="true" />
@@ -236,7 +236,7 @@ export default function ClaimStridePage() {
         </AnimateOnScroll>
       </Section>
 
-      <Section id="pilot" kicker="The pilot" title="Three practices, set up with us on their own reports." titleMax="max-w-[22ch]">
+      <Section id="pilot" kicker="The pilot" title="A small group of practices, set up with us on their own reports." titleMax="max-w-[22ch]">
         <div className={s.features}>
           {PILOT.map((f, i) => (
             <AnimateOnScroll key={f.k} delay={i * 80} className={s.feature}>
@@ -249,7 +249,7 @@ export default function ClaimStridePage() {
 
       <Section>
         <AnimateOnScroll className={s.cta}>
-          <p className={s.ctaH}>Want one of the three spots?</p>
+          <p className={s.ctaH}>Want a spot in the pilot?</p>
           <p className={s.ctaT}>
             It starts with a free 30-minute call, and you keep the written map of what we find.
           </p>
