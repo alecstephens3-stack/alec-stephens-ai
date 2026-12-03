@@ -40,14 +40,6 @@
 .lockupBy { font-size: 15px; font-weight: 500; color: #46606B; padding-top: 4px; }
 .accent { color: #0E7FA8; }
 
-/* Pilot pill under the lockup (3 Dec 2026). Jumps to the closing band. */
-.pilotPill { display: flex; width: fit-content; align-items: center; gap: 9px; margin: 16px auto 0; padding: 8px 16px 8px 13px; border-radius: 999px; min-height: 36px;
-  font-size: 15px; font-weight: 600; letter-spacing: -.005em; color: #0A4A63; text-decoration: none;
-  background: rgba(14, 127, 168, .09); box-shadow: inset 0 0 0 1px rgba(14, 127, 168, .22); transition: background .2s ease; }
-.pilotPill:hover { background: rgba(14, 127, 168, .15); }
-.pilotPill:focus-visible { outline: 2px solid #0E7FA8; outline-offset: 3px; }
-.pilotDot { width: 9px; height: 9px; border-radius: 50%; background: #1FB57A; box-shadow: 0 0 0 4px rgba(31, 181, 122, .2); }
-
 /* ── The depth frame, sized to the scene's app window (648x402 of its 720x420) ── */
 .dx { height: auto !important; aspect-ratio: 1180 / 706; }
 .dx :global(.dx-backdrop) {

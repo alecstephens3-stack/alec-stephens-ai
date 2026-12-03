@@ -51,8 +51,6 @@ const FEATURES = [
 
 /* Plain words for a practice owner (11 Nov 2026: the list of code tools meant nothing to them). */
 const UNDER = [
-  { k: "How the report gets in", v: "On Compulink, an agent runs your aging report every weekday morning. On other software, your billing specialist sends the report she already exports." },
-  { k: "The clearinghouse", v: "Insurer lookups run through Stedi. Syntegrity is a Stedi Platform Partner." },
   { k: "Where your data lives", v: "On a private server set up for your practice alone, under a signed BAA." },
   { k: "Who can sign in", v: "Only your practice's own people." },
   { k: "What a lookup costs", v: "You see the cost before every run, and you set a monthly limit." },
@@ -88,6 +86,14 @@ const BESIDE = [
   { k: "The nearest deadline comes first", v: "Claims are ordered by timely filing deadline, so the ones about to expire are worked first." },
 ];
 
+/* The pilot (Alec, 3 Dec 2026): three spots, no price on the page. Same cards as "On the board". */
+const PILOT = [
+  { k: "Three spots", v: "We are taking three independent practices, so each one gets our full attention through setup and the first months." },
+  { k: "Your aging report, pulled for you", v: "On Compulink, an agent runs the aging report every weekday morning. On other software, your billing specialist sends the report she already exports." },
+  { k: "Checked through Stedi", v: "Insurer lookups run through Stedi, a healthcare clearinghouse. Syntegrity is a Stedi Platform Partner." },
+  { k: "You shape what comes next", v: "We set it up with you on your own reports, and what your billing specialist tells us decides what we build next." },
+];
+
 function Lockup() {
   return (
     <span className={`${s.lockup} ${instrument.className}`}>
@@ -107,10 +113,6 @@ export default function ClaimStridePage() {
       <section className="v7-hero" style={{ position: "relative", isolation: "isolate" }}>
         <div className="v7-hero-copy">
           <Lockup />
-          <a href="#pilot" className={s.pilotPill}>
-            <span className={s.pilotDot} aria-hidden="true" />
-            Pilot open: three spots
-          </a>
           <h1 className="v7-head">
             Your stuck claims, with the reason and <span className={s.accent}>the next step</span>.
           </h1>
@@ -125,6 +127,16 @@ export default function ClaimStridePage() {
             <ButtonLink href="#how" variant="ghost">
               See how it works
             </ButtonLink>
+          </div>
+          {/* The homepage's own band (v7/claims-band.tsx): ink on a hairline with the disc arrow. */}
+          <div className="v7-claims-band">
+            <a href="#pilot" className="v7-claims-link">
+              <span>
+                <span className="v7-claims-ask">The pilot is open for three practices.</span>{" "}
+                <span className="v7-claims-go">See the pilot</span>
+              </span>
+              <span className="arrow-link-ar" aria-hidden="true" />
+            </a>
           </div>
           <p className="v7-proof">A Stedi Platform Partner. Works from your Compulink or Dentrix reports, on a private server under a signed BAA.</p>
         </div>
@@ -224,12 +236,22 @@ export default function ClaimStridePage() {
         </AnimateOnScroll>
       </Section>
 
-      <Section id="pilot">
+      <Section id="pilot" kicker="The pilot" title="Three practices, set up with us on their own reports." titleMax="max-w-[22ch]">
+        <div className={s.features}>
+          {PILOT.map((f, i) => (
+            <AnimateOnScroll key={f.k} delay={i * 80} className={s.feature}>
+              <p className={s.featureK}>{f.k}</p>
+              <p className={s.featureV}>{f.v}</p>
+            </AnimateOnScroll>
+          ))}
+        </div>
+      </Section>
+
+      <Section>
         <AnimateOnScroll className={s.cta}>
-          <p className={s.ctaH}>The pilot is open, with three spots for independent practices.</p>
+          <p className={s.ctaH}>Want one of the three spots?</p>
           <p className={s.ctaT}>
-            We set ClaimStride up with you on your own reports, and what you tell us shapes what we build next. It
-            starts with a free 30-minute call.
+            It starts with a free 30-minute call, and you keep the written map of what we find.
           </p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <ButtonLink href={V7_CTA.href} external>
