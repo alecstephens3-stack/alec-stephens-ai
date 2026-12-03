@@ -50,9 +50,6 @@ const PRICE = [
 
 const TRUST = ["A Stedi Platform Partner", "A private server under a signed BAA"];
 
-/* Backdrop versions for Alec to pick from: ?bg=contour (default), ?bg=skyline, ?bg=both. */
-type Bg = "contour" | "skyline" | "both";
-
 function Lockup() {
   return (
     <span className={`${s.lockup} ${instrument.className}`}>
@@ -66,15 +63,13 @@ function Lockup() {
   );
 }
 
-export default async function ClaimStridePage({ searchParams }: { searchParams: Promise<{ bg?: string }> }) {
-  const q = (await searchParams).bg;
-  const bg: Bg = q === "skyline" || q === "both" ? q : "contour";
+export default function ClaimStridePage() {
   return (
     <div className={`${s.page} ${s.short}`}>
       <div className={s.backdrop} aria-hidden="true">
-        {bg !== "skyline" && <span className={s.contourTop} />}
-        {bg !== "skyline" && <span className={s.contourLow} />}
-        {bg !== "contour" && <span className={s.skyline} />}
+        {/* Contour lines: Alec's pick of three backdrops, 3 Dec 2026. */}
+        <span className={s.contourTop} />
+        <span className={s.contourLow} />
       </div>
 
       <section className={`v7-hero ${s.hero}`} style={{ position: "relative", isolation: "isolate" }}>
