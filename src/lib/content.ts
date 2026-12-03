@@ -18,7 +18,7 @@ export const SITE_NAME = "Stephens AI";
 export const SITE_URL = "https://stephensai.co";
 export const CONTACT_EMAIL = "alec@stephensai.co";
 export const SECOND_EMAIL = "jusheen@stephensai.co";
-export const CALENDLY = "https://calendly.com/alecpstephens/30min";
+export const CALENDLY = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2EhSWv0sK0A-wxIwqYyxY1PNaylVsLlqA0iuChFY_gt4MTRVIgYVMiZd9TlUm-ahpEsRUMiSbo";
 export const CONTACT_EMAIL_JUSHEEN = "jusheen@stephensai.co";
 
 // Shown on /privacy and /terms. Bump this whenever either page changes in

@@ -69,10 +69,10 @@ const sections: LegalSection[] = [
         </p>
         <h3>Scheduling</h3>
         <p>
-          Our scheduling link is hosted by Calendly. When you book a call,
-          Calendly collects the details you enter and shares them with us so the
-          meeting can be created. Calendly processes that information under its
-          own privacy policy.
+          Our scheduling link is hosted by Google Calendar. When you book a
+          call, Google collects the details you enter and shares them with us
+          so the meeting can be created. Google processes that information
+          under its own privacy policy.
         </p>
         <h3>Direct correspondence</h3>
         <p>
@@ -207,11 +207,7 @@ const sections: LegalSection[] = [
             </tr>
             <tr>
               <td>Google Workspace</td>
-              <td>Email, calendar, and document storage</td>
-            </tr>
-            <tr>
-              <td>Calendly</td>
-              <td>Scheduling</td>
+              <td>Email, calendar, scheduling, and document storage</td>
             </tr>
             <tr>
               <td>Fathom</td>
