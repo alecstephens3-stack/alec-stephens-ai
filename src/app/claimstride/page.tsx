@@ -51,6 +51,8 @@ const FEATURES = [
 
 /* Plain words for a practice owner (11 Nov 2026: the list of code tools meant nothing to them). */
 const UNDER = [
+  { k: "How the report gets in", v: "On Compulink, an agent runs your aging report every weekday morning. On other software, your billing specialist sends the report she already exports." },
+  { k: "The clearinghouse", v: "Insurer lookups run through Stedi. Syntegrity is a Stedi Platform Partner." },
   { k: "Where your data lives", v: "On a private server set up for your practice alone, under a signed BAA." },
   { k: "Who can sign in", v: "Only your practice's own people." },
   { k: "What a lookup costs", v: "You see the cost before every run, and you set a monthly limit." },
@@ -105,11 +107,15 @@ export default function ClaimStridePage() {
       <section className="v7-hero" style={{ position: "relative", isolation: "isolate" }}>
         <div className="v7-hero-copy">
           <Lockup />
+          <a href="#pilot" className={s.pilotPill}>
+            <span className={s.pilotDot} aria-hidden="true" />
+            Pilot open: three spots
+          </a>
           <h1 className="v7-head">
             Your stuck claims, with the reason and <span className={s.accent}>the next step</span>.
           </h1>
           <p className="v7-sub">
-            ClaimStride checks each unpaid claim with its insurer through a clearinghouse, then puts them in front of
+            ClaimStride checks each unpaid claim with its insurer through Stedi, then puts them in front of
             your billing specialist with the next step, nearest timely filing deadline first. For eye care and dental practices.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -120,7 +126,7 @@ export default function ClaimStridePage() {
               See how it works
             </ButtonLink>
           </div>
-          <p className="v7-proof">Works from your Compulink or Dentrix reports, on a private server under a signed BAA.</p>
+          <p className="v7-proof">A Stedi Platform Partner. Works from your Compulink or Dentrix reports, on a private server under a signed BAA.</p>
         </div>
         <div className="v7-hero-window">
           <ClaimStrideHero />
@@ -218,11 +224,12 @@ export default function ClaimStridePage() {
         </AnimateOnScroll>
       </Section>
 
-      <Section>
+      <Section id="pilot">
         <AnimateOnScroll className={s.cta}>
-          <p className={s.ctaH}>Now in early access for eye care and dental practices.</p>
+          <p className={s.ctaH}>The pilot is open, with three spots for independent practices.</p>
           <p className={s.ctaT}>
-            It starts with a free 30-minute call, and you keep the written map of what we find.
+            We set ClaimStride up with you on your own reports, and what you tell us shapes what we build next. It
+            starts with a free 30-minute call.
           </p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
             <ButtonLink href={V7_CTA.href} external>

@@ -24,8 +24,8 @@ const STEPS = [
     alt: "The ClaimStride board for a sample eye clinic: the week's aging report, open claims by age in coloured cards, and the oldest denials flagged in red",
   },
   {
-    title: "Ask every insurer",
-    body: "Unpaid claims go to their insurers in one run, through a healthcare clearinghouse. Where an insurer answers electronically, you get a clear status. Where it doesn't, the claim is marked for a call, never a guess. The cost shows before each run, with a monthly limit.",
+    title: "Ask the insurers",
+    body: "Unpaid claims go to their insurers in one run, through Stedi, a healthcare clearinghouse. Where an insurer answers electronically, you get a clear status. Where it doesn't, the claim is marked for a call, never a guess. The cost shows before each run, with a monthly limit.",
     img: "step-2-insurers",
     phone: "hero-phone",
     w: 1296,
