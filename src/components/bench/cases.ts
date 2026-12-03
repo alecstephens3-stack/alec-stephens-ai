@@ -68,7 +68,7 @@ export const SITE: Site = {
   "title": "Alec Stephens · What I've built",
   "description": "10 builds I've shipped: insurance claims software, computer-use agents, invoice processing under a HIPAA agreement, a clinic knowledge base, a PTO and payroll system, and more.",
   "email": "alec@syntegrityai.com",
-  "calendly": "https://calendly.com/alecpstephens/30min",
+  "calendly": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2EhSWv0sK0A-wxIwqYyxY1PNaylVsLlqA0iuChFY_gt4MTRVIgYVMiZd9TlUm-ahpEsRUMiSbo",
   "github": "https://github.com/alecstephens3-stack",
   "linkedin": "https://www.linkedin.com/in/alecpstephens/",
   "upwork": "https://www.upwork.com/freelancers/~0144c4c3757a94de2e",

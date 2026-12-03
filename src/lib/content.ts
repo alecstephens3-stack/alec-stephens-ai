@@ -18,7 +18,7 @@ export const SITE_NAME = "Syntegrity";
 export const SITE_URL = "https://syntegrityai.com";
 export const CONTACT_EMAIL = "alec@syntegrityai.com";
 export const SECOND_EMAIL = "jusheen@syntegrityai.com";
-export const CALENDLY = "https://calendly.com/alecpstephens/30min";
+export const CALENDLY = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2EhSWv0sK0A-wxIwqYyxY1PNaylVsLlqA0iuChFY_gt4MTRVIgYVMiZd9TlUm-ahpEsRUMiSbo";
 export const CONTACT_EMAIL_JUSHEEN = "jusheen@syntegrityai.com";
 
 // Shown on /privacy and /terms. Bump this whenever either page changes in
