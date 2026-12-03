@@ -284,6 +284,15 @@
 @media (max-width: 860px) { .pilot { grid-template-columns: 1fr; } }
 .trust { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 36px; font-size: 17px; font-weight: 500; color: #2B4651; }
 
-/* The selling line by the buttons (3 Dec 2026): plain words with a flat mint marker stroke behind them. Never a pill. */
-.spots { margin-top: 22px; font-size: 20px; font-weight: 500; color: #0A1C26; }
-.hl { display: inline-block; font-weight: 700; color: #06241A; padding: .12em .42em .14em; margin-right: .12em; border-radius: 6px; background: #3FD69B; transform: rotate(-1.2deg); box-shadow: 0 6px 14px rgba(31, 181, 122, .28); }
+/* The top line (3 Dec 2026, Alec's pick of four): one ink line fixed above the menu. The menu and the hero
+   move down by its height. No highlight sits by the buttons any more. */
+.topline { position: fixed; top: 0; left: 0; right: 0; z-index: 60; height: 44px; margin: 0; padding: 0 14px; display: flex; align-items: center; justify-content: center; gap: 16px;
+  background: #0A1C26; color: #EAF4F6; font-size: 15.5px; font-weight: 500; white-space: nowrap; }
+.topline a { color: #3FD69B; font-weight: 700; text-decoration: none; padding: 10px 0; }
+.topline a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.topline a:focus-visible { outline: 2px solid #3FD69B; outline-offset: 2px; border-radius: 4px; }
+.toplineShort { display: none; }
+@media (max-width: 640px) { .topline { font-size: 14.5px; gap: 12px; } .toplineLong { display: none; } .toplineShort { display: inline; } }
+:global(body):has(.short) :global(header.fixed) { top: 58px; }
+@media (min-width: 768px) { :global(body):has(.short) :global(header.fixed) { top: 66px; } }
+.short .hero { margin-top: 44px; }
