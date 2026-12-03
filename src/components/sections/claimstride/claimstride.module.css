@@ -285,5 +285,5 @@
 .trust { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 36px; font-size: 17px; font-weight: 500; color: #2B4651; }
 
 /* The selling line by the buttons (3 Dec 2026): plain words with a flat mint marker stroke behind them. Never a pill. */
-.spots { margin-top: 18px; font-size: 18px; font-weight: 500; color: #0A1C26; }
-.hl { font-weight: 700; padding: 0 .18em; background: linear-gradient(transparent 52%, rgba(63, 214, 155, .55) 52%, rgba(63, 214, 155, .55) 92%, transparent 92%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.spots { margin-top: 22px; font-size: 20px; font-weight: 500; color: #0A1C26; }
+.hl { display: inline-block; font-weight: 700; color: #06241A; padding: .12em .42em .14em; margin-right: .12em; border-radius: 6px; background: #3FD69B; transform: rotate(-1.2deg); box-shadow: 0 6px 14px rgba(31, 181, 122, .28); }
