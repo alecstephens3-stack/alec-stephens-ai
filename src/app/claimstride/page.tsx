@@ -66,6 +66,16 @@ function Lockup() {
 export default function ClaimStridePage() {
   return (
     <div className={`${s.page} ${s.short}`}>
+      {/* One ink line above the menu (Alec's pick, 3 Dec 2026). It replaces every highlight by the buttons. */}
+      <p className={s.topline}>
+        <span>
+          <span className={s.toplineLong}>The ClaimStride pilot is open. Spots are limited.</span>
+          <span className={s.toplineShort}>Pilot open. Spots are limited.</span>
+        </span>
+        <a href={V7_CTA.href} target="_blank" rel="noopener noreferrer">
+          Reserve a spot <span aria-hidden="true">&rarr;</span>
+        </a>
+      </p>
       <div className={s.backdrop} aria-hidden="true">
         {/* Contour lines: Alec's pick of three backdrops, 3 Dec 2026. */}
         <span className={s.contourTop} />
@@ -90,9 +100,6 @@ export default function ClaimStridePage() {
               See the pilot
             </ButtonLink>
           </div>
-          <p className={s.spots}>
-            <span className={s.hl}>Limited spots</span> in the pilot, open now.
-          </p>
         </div>
         <div className="v7-hero-window">
           <ClaimStrideHero />
@@ -145,9 +152,7 @@ export default function ClaimStridePage() {
               <ButtonLink href={V7_CTA.href} external>
                 Reserve a spot
               </ButtonLink>
-              <p className={s.pilotNote}>
-                <span className={s.hl}>Limited spots.</span> It starts with a free 30-minute call.
-              </p>
+              <p className={s.pilotNote}>It starts with a free 30-minute call.</p>
             </div>
           </div>
           <div className={s.priceCard}>
