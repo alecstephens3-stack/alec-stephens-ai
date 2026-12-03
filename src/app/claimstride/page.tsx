@@ -34,11 +34,12 @@ const REAL = [
   { n: "97 claims", l: "answered by their insurers in about 2 minutes, on her first live run" },
 ];
 
-/* How it works, in three plain steps. */
+/* How it works, in four plain steps (never a group of three: Alec, 3 Dec 2026). */
 const STEPS = [
   { n: "1", k: "We pull your aging report", v: "From the EHR you already use. Nothing to install, and no vendor integration to wait for." },
   { n: "2", k: "We ask the insurers", v: "Unpaid claims go to their insurers through Stedi. No electronic answer means a call, never a guess." },
-  { n: "3", k: "One list for your billing specialist", v: "Every claim with its status and its next step, nearest filing deadline first." },
+  { n: "3", k: "We read the payment files", v: "ERAs and scanned EOBs are read too, so a denial shows its codes in plain words." },
+  { n: "4", k: "Your billing specialist gets one list", v: "Every claim with its status and its next step, nearest filing deadline first." },
 ];
 
 /* Pilot price (Alec, 3 Dec 2026; terms locked 2 Dec, brainstorms/2026-12-02-sara-referral-partnership.md). */
@@ -47,7 +48,7 @@ const PRICE = [
   { n: "$399", u: "a month" },
 ];
 
-const TRUST = ["A Stedi Platform Partner", "A private server under a signed BAA", "2,596 automated tests before every release"];
+const TRUST = ["A Stedi Platform Partner", "A private server under a signed BAA"];
 
 /* Backdrop versions for Alec to pick from: ?bg=contour (default), ?bg=skyline, ?bg=both. */
 type Bg = "contour" | "skyline" | "both";
