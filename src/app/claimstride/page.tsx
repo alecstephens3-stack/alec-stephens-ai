@@ -88,12 +88,15 @@ export default async function ClaimStridePage({ searchParams }: { searchParams: 
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <ButtonLink href={V7_CTA.href} external>
-              {V7_CTA.label}
+              Reserve a spot
             </ButtonLink>
             <ButtonLink href="#pilot" variant="ghost">
               See the pilot
             </ButtonLink>
           </div>
+          <p className={s.spots}>
+            <span className={s.hl}>Limited spots</span> in the pilot, open now.
+          </p>
         </div>
         <div className="v7-hero-window">
           <ClaimStrideHero />
@@ -140,13 +143,15 @@ export default async function ClaimStridePage({ searchParams }: { searchParams: 
             <h2 className={`${s.h2} ${instrument.className}`}>The pilot is open, and spots are limited.</h2>
             <p className={s.pilotT}>
               We set ClaimStride up with you on your own reports, and what your billing specialist tells us shapes
-              what we build next.
+              what we build next. We are keeping the group small, so each practice gets our full attention.
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <ButtonLink href={V7_CTA.href} external>
-                {V7_CTA.label}
+                Reserve a spot
               </ButtonLink>
-              <p className={s.pilotNote}>It starts with a free 30-minute call.</p>
+              <p className={s.pilotNote}>
+                <span className={s.hl}>Limited spots.</span> It starts with a free 30-minute call.
+              </p>
             </div>
           </div>
           <div className={s.priceCard}>

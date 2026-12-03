@@ -283,3 +283,7 @@
 .priceFine { margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(10, 28, 38, .1); font-size: 16.5px; line-height: 1.5; color: #2B4651; }
 @media (max-width: 860px) { .pilot { grid-template-columns: 1fr; } }
 .trust { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 36px; font-size: 17px; font-weight: 500; color: #2B4651; }
+
+/* The selling line by the buttons (3 Dec 2026): plain words with a flat mint marker stroke behind them. Never a pill. */
+.spots { margin-top: 18px; font-size: 18px; font-weight: 500; color: #0A1C26; }
+.hl { font-weight: 700; padding: 0 .18em; background: linear-gradient(transparent 52%, rgba(63, 214, 155, .55) 52%, rgba(63, 214, 155, .55) 92%, transparent 92%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
