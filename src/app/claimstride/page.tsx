@@ -122,13 +122,13 @@ export default function ClaimStridePage() {
         <h2 className={`${s.h2} ${instrument.className}`}>How it works</h2>
         <ol className={s.steps}>
           {STEPS.map((st, i) => (
-            <AnimateOnScroll key={st.n} delay={i * 80}>
-              <li className={s.step}>
+            <li key={st.n} className={s.step}>
+              <AnimateOnScroll delay={i * 80}>
                 <span className={`${s.stepNum} ${instrument.className}`} aria-hidden="true">{st.n}</span>
                 <p className={`${s.stepK} ${instrument.className}`}>{st.k}</p>
                 <p className={s.stepV}>{st.v}</p>
-              </li>
-            </AnimateOnScroll>
+              </AnimateOnScroll>
+            </li>
           ))}
         </ol>
       </section>
